@@ -1,0 +1,17 @@
+# Jangan commit data lokal, cache, log, atau token.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+
+data/
+logs/
+*.log
+
+# Token asli tidak boleh masuk repo — config.py hanya placeholder.
+# (Kalau suatu saat mengisi token asli di config.py, jangan `git add config.py`.)
