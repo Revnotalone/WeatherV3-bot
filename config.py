@@ -21,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent
 # ============================================================
 # WAJIB — token bot dari @BotFather
 # ============================================================
-BOT_TOKEN = "PASTE_TOKEN_DISINI"
+BOT_TOKEN = "9287681185:AAHpUXG4vhi8vIBtZa6k50XoBBrZNr7wID8"
 
 # ============================================================
 # Identitas (dipakai di User-Agent; beberapa API meminta kontak asli)
@@ -29,14 +29,14 @@ BOT_TOKEN = "PASTE_TOKEN_DISINI"
 # PENTING: isi email ASLI di sini. Kalau dibiarkan kosong/placeholder,
 # User-Agent tetap dibuat tanpa alamat email — karena Nominatim dan MET Norway
 # MEMBLOKIR (HTTP 403) alamat contoh seperti "admin@example.com".
-CONTACT_EMAIL = ""           # contoh: "kamu@gmail.com"
+CONTACT_EMAIL = "rqrre320@gmail.com"           # contoh: "kamu@gmail.com"
 BOT_NAME = "WeatherBot"
 APP_VERSION = "2.0.1"
 
 # ============================================================
 # Admin
 # ============================================================
-ADMIN_IDS: set[int] = set()  # contoh: {123456789}
+ADMIN_IDS: set[int] = "6708512466"  # contoh: {123456789}
 
 # ============================================================
 # Default user
